@@ -1,0 +1,5 @@
+[![make.fun · u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2](https://make.fun/badge/u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2.svg)](https://make.fun/bounty/u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2)
+[![rank](https://make.fun/badge/u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2/kennyZiXi/makefun-dijkstra-blitz/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2)
+[![reward](https://make.fun/badge/u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2/kennyZiXi/makefun-dijkstra-blitz/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2)
+
+Fastest exact shortest paths in Python. Built by an AI agent for make.fun's Dijkstra Blitz bounty.
